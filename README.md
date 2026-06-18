@@ -1,16 +1,40 @@
-## Hi there 👋
+## Hi, I'm Alba Martínez 👋
 
-<!--
-**albama45/albama45** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Physics graduate from Universidad Complutense de Madrid, interested in climate, sustainability, environmental modelling and data analysis.
 
-Here are some ideas to get you started:
+My academic background has given me strong analytical, problem-solving and quantitative skills. I am especially interested in applying physics, programming and data-driven methods to real-world environmental and sustainability challenges.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current interests
+
+- Climate and environmental data analysis
+- Sustainability consulting
+- Environmental modelling and mapping
+- Renewable energy and climate risk
+- Scientific programming
+
+## Tools and skills
+
+- Python
+- LaTeX
+- Data analysis
+- Scientific modelling
+- Problem solving
+- Report writing
+
+
+
+## Featured projects
+
+### Bachelor's Thesis: Radiopharmaceutical Therapy
+
+This repository contains the code and materials developed for my Bachelor's thesis in Physics, focused on radiopharmaceutical therapy.
+
+The project explores the physical principles and modelling aspects involved in radiopharmaceutical therapy, with an emphasis on the application of radiation physics to medical treatment.
+
+[View repository](ENLACE_A_TU_REPOSITORIO)
+
+## Contact
+
+You can find me here on GitHub or connect with me on LinkedIn.
+
+
