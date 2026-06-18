@@ -29,7 +29,7 @@ My academic background has given me strong analytical, problem-solving and quant
 
 This repository contains the code and materials developed for my Bachelor's thesis in Physics, focused on radiopharmaceutical therapy.
 
-The project explores the physical principles and modelling aspects involved in radiopharmaceutical therapy, with an emphasis on the application of radiation physics to medical treatment.
+The project explores the physical principles and modelling aspects involved in radiopharmaceutical use, with an emphasis on the application of radiation physics to medical imaging.
 
 [View repository](https://github.com/albama45/PET_Image_Dosimetry)
 
