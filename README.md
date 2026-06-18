@@ -31,7 +31,7 @@ This repository contains the code and materials developed for my Bachelor's thes
 
 The project explores the physical principles and modelling aspects involved in radiopharmaceutical therapy, with an emphasis on the application of radiation physics to medical treatment.
 
-[View repository](ENLACE_A_TU_REPOSITORIO)
+[View repository](https://github.com/albama45/PET_Image_Dosimetry)
 
 ## Contact
 
